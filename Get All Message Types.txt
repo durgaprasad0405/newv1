@@ -1,0 +1,152 @@
+[
+    {
+        "messageType": "Authz_v2test",
+        "createUserIDCD": "Authz",
+        "createDate": "2025-09-09T02:55:35-0400"
+    },
+    {
+        "messageType": "BILLING",
+        "createUserIDCD": "LILO XYZ",
+        "createDate": "2022-12-27T20:19:49-0500"
+    },
+    {
+        "messageType": "CAMPUS_STATUS_EXPLAINATION_MESSAGE",
+        "createUserIDCD": "LILOCONV",
+        "createDate": "2009-09-29T14:23:29-0400"
+    },
+    {
+        "messageType": "CHECKIN_SPIEL",
+        "createUserIDCD": "LILO CONV",
+        "createDate": "2009-09-10T14:05:53-0400"
+    },
+    {
+        "messageType": "EMAIL_DISCLAIMER",
+        "createUserIDCD": "LILO CONV",
+        "createDate": "2009-09-10T14:05:53-0400"
+    },
+    {
+        "messageType": "EXPRESS_CHECKOUT_MESSAGE",
+        "createUserIDCD": "LILOCONV",
+        "createDate": "2009-09-29T14:23:28-0400"
+    },
+    {
+        "messageType": "FOLIO_GUEST_INVOICE_MESSAGE",
+        "createUserIDCD": "LILO CONV",
+        "createDate": "2009-09-10T14:05:53-0400"
+    },
+    {
+        "messageType": "GENERAL_DISCLAIMER",
+        "createUserIDCD": "LILO CONV",
+        "createDate": "2009-09-10T14:05:53-0400"
+    },
+    {
+        "messageType": "GROUP_MASTER_FOLIO_ACTIVITY_DISCLAIMER",
+        "createUserIDCD": "LILO CONV",
+        "createDate": "2009-09-10T14:05:53-0400"
+    },
+    {
+        "messageType": "GROUP_MASTER_FOLIO_INVOICE_DISCLAIMER",
+        "createUserIDCD": "LILO CONV",
+        "createDate": "2009-09-10T14:05:53-0400"
+    },
+    {
+        "messageType": "GUEST_FOLIO_ACTIVITY_DISCLAIMER",
+        "createUserIDCD": "LILO CONV",
+        "createDate": "2009-09-10T14:05:53-0400"
+    },
+    {
+        "messageType": "GUEST_FOLIO_INVOICE_DISCLAIMER",
+        "createUserIDCD": "LILO CONV",
+        "createDate": "2009-09-10T14:05:53-0400"
+    },
+    {
+        "messageType": "PARKING_PLACARD_DISCLAIMER",
+        "createUserIDCD": "LILO CONV",
+        "createDate": "2009-09-10T14:05:53-0400"
+    },
+    {
+        "messageType": "PKG_COMPONENT_RPT_DISCLAIMER",
+        "createUserIDCD": "LILO CONV",
+        "createDate": "2009-09-10T14:05:53-0400"
+    },
+    {
+        "messageType": "PRINT_DISCLAIMER",
+        "createUserIDCD": "LILO CONV",
+        "createDate": "2009-09-10T14:05:53-0400"
+    },
+    {
+        "messageType": "REGISTRATION_CARD_MESSAGE",
+        "createUserIDCD": "LILO CONV",
+        "createDate": "2009-09-10T14:05:53-0400"
+    },
+    {
+        "messageType": "RESERVATION_HEADER_MESSAGE",
+        "createUserIDCD": "LILO CONV",
+        "createDate": "2009-09-10T14:05:53-0400"
+    },
+    {
+        "messageType": "RESORT_ACCOUNT_LIMIT_MESSAGE",
+        "createUserIDCD": "LILOCONV",
+        "createDate": "2009-09-29T14:23:29-0400"
+    },
+    {
+        "messageType": "RESORT_DIRECTIONS_MESSAGE",
+        "createUserIDCD": "LILO CONV",
+        "createDate": "2009-09-10T14:05:53-0400"
+    },
+    {
+        "messageType": "RESORT_LEVEL_MESSAGE",
+        "createUserIDCD": "LILOCONV",
+        "createDate": "2009-09-29T14:23:29-0400"
+    },
+    {
+        "messageType": "RESORT_TELEVISION_INFO_MESSAGE",
+        "createUserIDCD": "LILO CONV",
+        "createDate": "2009-09-10T14:05:53-0400"
+    },
+    {
+        "messageType": "SDET_TEST_Modify",
+        "createUserIDCD": "karup006",
+        "createDate": "2022-12-30T18:24:29-0500"
+    },
+    {
+        "messageType": "string",
+        "createUserIDCD": "string",
+        "createDate": "2023-09-07T10:13:36-0400"
+    },
+    {
+        "messageType": "TEST",
+        "createUserIDCD": "TEST1234",
+        "createDate": "2025-09-08T01:49:36-0400"
+    },
+    {
+        "messageType": "TEST8",
+        "createUserIDCD": "TEST1234",
+        "createDate": "2023-07-31T10:15:05-0400"
+    },
+    {
+        "messageType": "TEST888",
+        "createUserIDCD": "TEST1234",
+        "createDate": "2023-08-25T08:29:23-0400"
+    },
+    {
+        "messageType": "TESTS3",
+        "createUserIDCD": "TEST1234",
+        "createDate": "2023-07-31T11:56:09-0400"
+    },
+    {
+        "messageType": "WELCOME_GUEST_MESSAGE",
+        "createUserIDCD": "LILO CONV",
+        "createDate": "2009-09-10T14:05:53-0400"
+    },
+    {
+        "messageType": "WELCOME_INTERNAL_MESSAGE",
+        "createUserIDCD": "LILO CONV",
+        "createDate": "2009-09-10T14:05:53-0400"
+    },
+    {
+        "messageType": "WELCOME_INTERNAL_MESSAGE_1",
+        "createUserIDCD": "LILO CONV_1",
+        "createDate": "2023-02-15T14:43:02-0500"
+    }
+]

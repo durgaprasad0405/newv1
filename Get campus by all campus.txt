@@ -1,0 +1,1289 @@
+[
+    {
+        "applicableResortIds": [
+            1,
+            18995875,
+            5,
+            18390992,
+            80010383,
+            80010388,
+            80069781,
+            19621562,
+            80010389,
+            80010390,
+            80069783,
+            273239,
+            80010391,
+            80069782,
+            80010384,
+            16491822,
+            80010385,
+            80010386,
+            80010387,
+            80010396,
+            80069789,
+            80010397,
+            80069788,
+            80010398,
+            80010399,
+            80010392,
+            80069785,
+            411930769,
+            17797842,
+            80010393,
+            80069784,
+            80010394,
+            80069787,
+            80010395,
+            80069786,
+            80010404,
+            80010405,
+            80010406,
+            80010407,
+            80010400,
+            80010401,
+            80010402,
+            80010403,
+            19295309,
+            80010408,
+            144943
+        ],
+        "businessUnits": [],
+        "campusId": 1,
+        "effectiveDate": "2022-10-11T00:00:00-0400",
+        "messages": [],
+        "name": "Walt Disney World",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            305669,
+            334223,
+            334222,
+            411701814,
+            334394
+        ],
+        "businessUnits": [],
+        "campusId": 2,
+        "effectiveDate": "1955-07-15T00:00:00-0400",
+        "messages": [],
+        "name": "Disneyland",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            367505,
+            367506
+        ],
+        "businessUnits": [],
+        "campusId": 3,
+        "effectiveDate": "2010-05-18T00:00:00-0400",
+        "messages": [],
+        "name": "Pacific Region GMT-10",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 520,
+        "effectiveDate": "2022-12-01T00:00:00-0500",
+        "messages": [],
+        "name": "Campus121",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 521,
+        "effectiveDate": "2022-12-01T00:00:00-0500",
+        "messages": [],
+        "name": "Pravin Test Campus",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 530,
+        "effectiveDate": "2022-12-01T00:00:00-0500",
+        "messages": [],
+        "name": "Campus121",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            18392368,
+            368076,
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 531,
+        "effectiveDate": "2022-12-01T00:00:00-0500",
+        "messages": [],
+        "name": "PravinTestCampus",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 532,
+        "effectiveDate": "2022-12-02T00:00:00-0500",
+        "messages": [],
+        "name": "PravinTestCampus",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 533,
+        "effectiveDate": "2022-12-02T00:00:00-0500",
+        "messages": [],
+        "name": "Campus122",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 534,
+        "effectiveDate": "2022-12-02T00:00:00-0500",
+        "messages": [],
+        "name": "Campus122",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368043,
+            17804240
+        ],
+        "businessUnits": [],
+        "campusId": 790,
+        "effectiveDate": "2023-04-20T00:00:00-0400",
+        "messages": [],
+        "name": "TestCampus11",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 535,
+        "effectiveDate": "2022-12-02T00:00:00-0500",
+        "messages": [],
+        "name": "PravinTestCampus",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 536,
+        "effectiveDate": "2022-12-02T00:00:00-0500",
+        "messages": [],
+        "name": "PravinTestCampus",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 537,
+        "effectiveDate": "2022-12-02T00:00:00-0500",
+        "messages": [],
+        "name": "PravinTestCampus",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 538,
+        "effectiveDate": "2022-12-02T00:00:00-0500",
+        "messages": [],
+        "name": "Campus122",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 539,
+        "effectiveDate": "2023-10-01T00:00:00-0400",
+        "messages": [],
+        "name": "Campus125125",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 540,
+        "effectiveDate": "2022-12-01T00:00:00-0500",
+        "messages": [],
+        "name": "Pravin Test Campus",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 541,
+        "effectiveDate": "2022-12-01T00:00:00-0500",
+        "messages": [],
+        "name": "PravinTestCampus",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368031
+        ],
+        "businessUnits": [],
+        "campusId": 293,
+        "effectiveDate": "2022-11-17T00:00:00-0500",
+        "messages": [],
+        "name": "Test_NEW_Campus",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 550,
+        "effectiveDate": "2022-12-31T00:00:00-0500",
+        "messages": [],
+        "name": "PravinTestCampus1234",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368031
+        ],
+        "businessUnits": [],
+        "campusId": 294,
+        "effectiveDate": "2022-11-17T00:00:00-0500",
+        "messages": [],
+        "name": "Test_NEW_Campus",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            15591871
+        ],
+        "businessUnits": [],
+        "campusId": 551,
+        "effectiveDate": "2022-12-05T00:00:00-0500",
+        "messages": [],
+        "name": "testN_01",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            15778160
+        ],
+        "businessUnits": [],
+        "campusId": 295,
+        "effectiveDate": "2018-02-08T00:00:00-0500",
+        "messages": [],
+        "name": "Test Campus - Deepali - 8th Feb",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            15591871
+        ],
+        "businessUnits": [],
+        "campusId": 552,
+        "effectiveDate": "2022-12-05T00:00:00-0500",
+        "messages": [],
+        "name": "testN_08",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            17902667
+        ],
+        "businessUnits": [],
+        "campusId": 296,
+        "effectiveDate": "2018-02-07T00:00:00-0500",
+        "messages": [],
+        "name": "Test_Res_Data_1",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 553,
+        "effectiveDate": "2023-10-01T00:00:00-0400",
+        "messages": [],
+        "name": "PravinTestCam15",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            15591940
+        ],
+        "businessUnits": [],
+        "campusId": 297,
+        "effectiveDate": "2018-02-13T00:00:00-0500",
+        "messages": [],
+        "name": "New_Campus",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            15591871
+        ],
+        "businessUnits": [],
+        "campusId": 554,
+        "effectiveDate": "2022-12-05T00:00:00-0500",
+        "messages": [],
+        "name": "testN_03",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            18684630
+        ],
+        "businessUnits": [],
+        "campusId": 810,
+        "effectiveDate": "2023-05-05T00:00:00-0400",
+        "messages": [],
+        "name": "TestToast",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            15591876,
+            15591875
+        ],
+        "businessUnits": [],
+        "campusId": 555,
+        "effectiveDate": "2022-12-05T00:00:00-0500",
+        "messages": [],
+        "name": "testN_09",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            19267391
+        ],
+        "businessUnits": [],
+        "campusId": 811,
+        "effectiveDate": "2023-05-05T00:00:00-0400",
+        "messages": [],
+        "name": "ToastTest",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            15591871
+        ],
+        "businessUnits": [],
+        "campusId": 556,
+        "effectiveDate": "2022-12-05T00:00:00-0500",
+        "messages": [],
+        "name": "testN_12",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            15591871
+        ],
+        "businessUnits": [],
+        "campusId": 557,
+        "effectiveDate": "2022-12-05T00:00:00-0500",
+        "messages": [],
+        "name": "testN_02",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            15778160
+        ],
+        "businessUnits": [],
+        "campusId": 301,
+        "effectiveDate": "2018-02-07T00:00:00-0500",
+        "messages": [],
+        "name": "Test_Manali",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            15591875
+        ],
+        "businessUnits": [],
+        "campusId": 558,
+        "effectiveDate": "2022-12-05T00:00:00-0500",
+        "messages": [],
+        "name": "testN_10",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            90001139
+        ],
+        "businessUnits": [],
+        "campusId": 302,
+        "effectiveDate": "2018-02-07T00:00:00-0500",
+        "messages": [],
+        "name": "Test_Res_Data",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            15591871
+        ],
+        "businessUnits": [],
+        "campusId": 559,
+        "effectiveDate": "2022-12-05T00:00:00-0500",
+        "messages": [],
+        "name": "testN_11",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            15591871
+        ],
+        "businessUnits": [],
+        "campusId": 560,
+        "effectiveDate": "2022-12-06T00:00:00-0500",
+        "messages": [],
+        "name": "testN_04",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            15591871
+        ],
+        "businessUnits": [],
+        "campusId": 561,
+        "effectiveDate": "2022-12-06T00:00:00-0500",
+        "messages": [],
+        "name": "testN_05",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            15591871
+        ],
+        "businessUnits": [],
+        "campusId": 562,
+        "effectiveDate": "2022-12-06T00:00:00-0500",
+        "messages": [],
+        "name": "testN_06",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 563,
+        "effectiveDate": "2023-10-01T00:00:00-0400",
+        "messages": [],
+        "name": "PravinCampusTest140",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            15591871
+        ],
+        "businessUnits": [],
+        "campusId": 564,
+        "effectiveDate": "2022-12-06T00:00:00-0500",
+        "messages": [],
+        "name": "testN_07",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            20
+        ],
+        "businessUnits": [],
+        "campusId": 310,
+        "effectiveDate": "2018-02-20T00:00:00-0500",
+        "messages": [],
+        "name": "Location_Test",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 570,
+        "effectiveDate": "2023-10-01T00:00:00-0400",
+        "messages": [],
+        "name": "PravinTestCampus5451",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 571,
+        "effectiveDate": "2023-10-01T00:00:00-0400",
+        "messages": [],
+        "name": "PravinTEst135",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 572,
+        "effectiveDate": "2023-10-10T00:00:00-0400",
+        "messages": [],
+        "name": "PravinCampusTest123",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 573,
+        "effectiveDate": "2023-10-01T00:00:00-0400",
+        "messages": [],
+        "name": "TestPiyush22",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            19585788
+        ],
+        "businessUnits": [],
+        "campusId": 574,
+        "effectiveDate": "2022-12-06T00:00:00-0500",
+        "messages": [],
+        "name": "testN_13",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368136
+        ],
+        "businessUnits": [],
+        "campusId": 830,
+        "effectiveDate": "2023-05-08T00:00:00-0400",
+        "messages": [],
+        "name": "testN_32",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            15591888
+        ],
+        "businessUnits": [],
+        "campusId": 575,
+        "effectiveDate": "2022-12-06T00:00:00-0500",
+        "messages": [],
+        "name": "testN_14",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            18684631
+        ],
+        "businessUnits": [],
+        "campusId": 576,
+        "effectiveDate": "2022-12-06T00:00:00-0500",
+        "messages": [],
+        "name": "testN_15",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            15591879
+        ],
+        "businessUnits": [],
+        "campusId": 577,
+        "effectiveDate": "2022-12-06T00:00:00-0500",
+        "messages": [],
+        "name": "testN_16",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 580,
+        "effectiveDate": "2023-10-01T00:00:00-0400",
+        "messages": [],
+        "name": "TestCampusPravinBB8",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            90001124,
+            16516897
+        ],
+        "businessUnits": [],
+        "campusId": 840,
+        "effectiveDate": "2023-05-08T00:00:00-0400",
+        "messages": [],
+        "name": "kuhiuhhni",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 590,
+        "effectiveDate": "2022-12-08T00:00:00-0500",
+        "messages": [],
+        "name": "TestCampusBB8",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 591,
+        "effectiveDate": "2023-10-01T00:00:00-0400",
+        "messages": [],
+        "name": "TestCampusP12",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 592,
+        "effectiveDate": "2023-10-01T00:00:00-0400",
+        "messages": [],
+        "name": "TestSumit",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368070
+        ],
+        "businessUnits": [],
+        "campusId": 850,
+        "effectiveDate": "2023-05-09T00:00:00-0400",
+        "messages": [],
+        "name": "ToastTestTest",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            15591890
+        ],
+        "businessUnits": [],
+        "campusId": 860,
+        "effectiveDate": "2023-05-16T00:00:00-0400",
+        "messages": [],
+        "name": "testN_33",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            16431846
+        ],
+        "businessUnits": [],
+        "campusId": 350,
+        "effectiveDate": "2018-02-26T00:00:00-0500",
+        "messages": [],
+        "name": "Test Campus - Deepali - 26 Feb",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            15591862
+        ],
+        "businessUnits": [],
+        "campusId": 351,
+        "effectiveDate": "2018-02-26T00:00:00-0500",
+        "messages": [],
+        "name": "Test Campus - Deepali - 26 Feb- Copy",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            17759289
+        ],
+        "businessUnits": [],
+        "campusId": 610,
+        "effectiveDate": "2022-12-14T00:00:00-0500",
+        "messages": [],
+        "name": "testN_17",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            411562523
+        ],
+        "businessUnits": [],
+        "campusId": 870,
+        "effectiveDate": "2023-06-05T00:00:00-0400",
+        "messages": [],
+        "name": "testN_34",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            16431846
+        ],
+        "businessUnits": [],
+        "campusId": 360,
+        "effectiveDate": "2018-02-27T00:00:00-0500",
+        "messages": [],
+        "name": "testAA",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 620,
+        "effectiveDate": "2022-12-14T00:00:00-0500",
+        "messages": [],
+        "name": "Zoomba",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            15591949,
+            144931,
+            368118
+        ],
+        "businessUnits": [],
+        "campusId": 621,
+        "effectiveDate": "2022-12-14T00:00:00-0500",
+        "messages": [],
+        "name": "testR_1",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            19625451,
+            15591881,
+            90001099
+        ],
+        "businessUnits": [],
+        "campusId": 880,
+        "effectiveDate": "2023-08-22T00:00:00-0400",
+        "messages": [],
+        "name": "Test V2 Campus",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368034
+        ],
+        "businessUnits": [],
+        "campusId": 370,
+        "effectiveDate": "2018-05-22T00:00:00-0400",
+        "messages": [],
+        "name": "Campus bEif7o",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            314236
+        ],
+        "businessUnits": [],
+        "campusId": 630,
+        "effectiveDate": "2022-12-15T00:00:00-0500",
+        "messages": [],
+        "name": "testN_18",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368049,
+            368052,
+            368046
+        ],
+        "businessUnits": [],
+        "campusId": 631,
+        "effectiveDate": "2022-12-15T00:00:00-0500",
+        "messages": [],
+        "name": "Test-R2",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368082
+        ],
+        "businessUnits": [],
+        "campusId": 890,
+        "effectiveDate": "2023-08-22T00:00:00-0400",
+        "messages": [],
+        "name": "testN_35",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368034
+        ],
+        "businessUnits": [],
+        "campusId": 380,
+        "effectiveDate": "2018-05-22T00:00:00-0400",
+        "messages": [],
+        "name": "Campus zvE3Gf",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368055,
+            142920,
+            119778,
+            90001097
+        ],
+        "businessUnits": [],
+        "campusId": 640,
+        "effectiveDate": "2022-12-15T00:00:00-0500",
+        "messages": [],
+        "name": "Test Campus",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            19030161
+        ],
+        "businessUnits": [],
+        "campusId": 900,
+        "effectiveDate": "2023-11-17T00:00:00-0500",
+        "messages": [],
+        "name": "test_2",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            18120539
+        ],
+        "businessUnits": [],
+        "campusId": 390,
+        "effectiveDate": "2018-09-03T00:00:00-0400",
+        "messages": [],
+        "name": "Authz_v2test",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            17410889,
+            15591900
+        ],
+        "businessUnits": [],
+        "campusId": 650,
+        "effectiveDate": "2022-12-16T00:00:00-0500",
+        "messages": [],
+        "name": "testN_20",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            38
+        ],
+        "businessUnits": [],
+        "campusId": 910,
+        "effectiveDate": "2023-11-17T00:00:00-0500",
+        "messages": [],
+        "name": "test_1",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            90001112,
+            15591871
+        ],
+        "businessUnits": [],
+        "campusId": 400,
+        "effectiveDate": "2022-07-21T00:00:00-0400",
+        "messages": [],
+        "name": "Best Campus",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            90001100
+        ],
+        "businessUnits": [],
+        "campusId": 660,
+        "effectiveDate": "2022-12-19T00:00:00-0500",
+        "messages": [],
+        "name": "testN_21",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            412155327
+        ],
+        "businessUnits": [],
+        "campusId": 920,
+        "effectiveDate": "2024-07-24T00:00:00-0400",
+        "messages": [],
+        "name": "testN_30",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            90001094
+        ],
+        "businessUnits": [],
+        "campusId": 410,
+        "effectiveDate": "2018-02-07T00:00:00-0500",
+        "messages": [],
+        "name": "Test_Kinjal",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            19164395
+        ],
+        "businessUnits": [],
+        "campusId": 411,
+        "effectiveDate": "1971-10-01T00:00:00-0400",
+        "messages": [],
+        "name": "Test_campus_Copy",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368121
+        ],
+        "businessUnits": [],
+        "campusId": 670,
+        "effectiveDate": "2022-12-21T00:00:00-0500",
+        "messages": [],
+        "name": "testN_22",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            15591889
+        ],
+        "businessUnits": [],
+        "campusId": 930,
+        "effectiveDate": "2024-09-09T00:00:00-0400",
+        "messages": [],
+        "name": "testcampus",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            53
+        ],
+        "businessUnits": [],
+        "campusId": 420,
+        "effectiveDate": "1971-10-01T00:00:00-0400",
+        "messages": [],
+        "name": "Test_campus_Copy_1",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368127
+        ],
+        "businessUnits": [],
+        "campusId": 680,
+        "effectiveDate": "2022-12-23T00:00:00-0500",
+        "messages": [],
+        "name": "testN_23",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368085,
+            15591892,
+            15591919,
+            90001105,
+            90001104,
+            90001114
+        ],
+        "businessUnits": [],
+        "campusId": 940,
+        "effectiveDate": "2024-10-16T00:00:00-0400",
+        "messages": [],
+        "name": "Pravin Tests1",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368058
+        ],
+        "businessUnits": [],
+        "campusId": 430,
+        "effectiveDate": "1971-10-01T00:00:00-0400",
+        "messages": [],
+        "name": "Walt Disney World_1",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079
+        ],
+        "businessUnits": [],
+        "campusId": 690,
+        "effectiveDate": "2022-11-17T00:00:00-0500",
+        "messages": [],
+        "name": "testN_24",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            90001096,
+            368067
+        ],
+        "businessUnits": [],
+        "campusId": 691,
+        "effectiveDate": "2022-12-27T00:00:00-0500",
+        "messages": [],
+        "name": "testN_25",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368088,
+            368103,
+            19628704
+        ],
+        "businessUnits": [],
+        "campusId": 950,
+        "effectiveDate": "2025-06-11T00:00:00-0400",
+        "messages": [],
+        "name": "test123",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            15778160
+        ],
+        "businessUnits": [],
+        "campusId": 440,
+        "effectiveDate": "1971-10-01T00:00:00-0400",
+        "messages": [],
+        "name": "Update Campus",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368061,
+            368031
+        ],
+        "businessUnits": [],
+        "campusId": 441,
+        "effectiveDate": "2018-02-07T00:00:00-0500",
+        "messages": [],
+        "name": "Test_Facility_campus",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368091
+        ],
+        "businessUnits": [],
+        "campusId": 700,
+        "effectiveDate": "2022-12-30T00:00:00-0500",
+        "messages": [],
+        "name": "testN_26",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            90001112,
+            15591871
+        ],
+        "businessUnits": [],
+        "campusId": 450,
+        "effectiveDate": "2022-07-21T00:00:00-0400",
+        "messages": [],
+        "name": "Best Campus",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            19506991
+        ],
+        "businessUnits": [],
+        "campusId": 710,
+        "effectiveDate": "2023-01-12T00:00:00-0500",
+        "messages": [],
+        "name": "testN_27",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            15591916,
+            15591915,
+            15591914
+        ],
+        "businessUnits": [],
+        "campusId": 460,
+        "effectiveDate": "2022-10-11T00:00:00-0400",
+        "messages": [],
+        "name": "Crazy campus",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            142999
+        ],
+        "businessUnits": [],
+        "campusId": 720,
+        "effectiveDate": "2023-01-25T00:00:00-0500",
+        "messages": [],
+        "name": "TestN_29",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            90001112,
+            15591871
+        ],
+        "businessUnits": [],
+        "campusId": 470,
+        "effectiveDate": "2022-11-17T00:00:00-0500",
+        "messages": [],
+        "name": "TREEES",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            90001112,
+            15591871
+        ],
+        "businessUnits": [],
+        "campusId": 471,
+        "effectiveDate": "2022-11-17T00:00:00-0500",
+        "messages": [],
+        "name": "TREEES",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            90001112,
+            15591871,
+            19506991
+        ],
+        "businessUnits": [],
+        "campusId": 472,
+        "effectiveDate": "2022-11-17T00:00:00-0500",
+        "messages": [],
+        "name": "TREEES",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368064
+        ],
+        "businessUnits": [],
+        "campusId": 730,
+        "effectiveDate": "2023-01-30T00:00:00-0500",
+        "messages": [],
+        "name": "test",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 480,
+        "effectiveDate": "2022-11-24T00:00:00-0500",
+        "messages": [],
+        "name": "Zoomba",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 481,
+        "effectiveDate": "2022-11-24T00:00:00-0500",
+        "messages": [],
+        "name": "Zoomba",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 490,
+        "effectiveDate": "2022-11-28T00:00:00-0500",
+        "messages": [],
+        "name": "Campus121",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            368079,
+            90001102
+        ],
+        "businessUnits": [],
+        "campusId": 500,
+        "effectiveDate": "2022-12-01T00:00:00-0500",
+        "messages": [],
+        "name": "Campus121",
+        "status": "ACTIVE"
+    },
+    {
+        "applicableResortIds": [
+            90001095
+        ],
+        "businessUnits": [],
+        "campusId": 510,
+        "effectiveDate": "1971-10-01T00:00:00-0400",
+        "messages": [],
+        "name": "Update Campus",
+        "status": "ACTIVE"
+    }
+]
